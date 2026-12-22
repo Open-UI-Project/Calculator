@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Калькулятор</string>
+
+    <!-- Common -->
+    <string name="action_back">Назад</string>
+    <string name="action_delete_char">Удалить символ</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_delete_entry">Удалить запись</string>
+    <string name="action_clear">Очистить</string>
+    <string name="action_cancel">Отмена</string>
+
+    <!-- Calculator -->
+    <string name="calc_history">История вычислений</string>
+    <string name="calc_converter">Конвертация единиц</string>
+    <string name="calc_num_systems">Системы счисления</string>
+    <string name="calc_scientific">Инженерный режим</string>
+    <string name="calc_more">Ещё</string>
+    <string name="menu_settings">Настройки</string>
+    <string name="menu_about">О приложении</string>
+    <string name="result">Результат</string>
+    <string name="copied_value">Скопировано: %1$s</string>
+    <string name="error">Ошибка</string>
+    <string name="error_division_by_zero">Деление на ноль</string>
+
+    <!-- History -->
+    <string name="history_title">История</string>
+    <string name="history_clear">Очистить историю</string>
+    <string name="history_clear_title">Очистить историю?</string>
+    <string name="history_clear_message">Все вычисления будут удалены с этого устройства. Восстановить их не получится.</string>
+    <string name="history_today">Сегодня</string>
+    <string name="history_yesterday">Вчера</string>
+    <string name="history_empty">История пуста</string>
+    <string name="history_empty_hint">Здесь появятся ваши вычисления</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_customization">КАСТОМИЗАЦИЯ</string>
+    <string name="settings_theme">Тема</string>
+    <string name="settings_monet_on">Динамические цвета включены</string>
+    <string name="settings_monet_off">Цвета из системных обоев</string>
+    <string name="settings_background">Фон приложения</string>
+    <string name="settings_info">Настройки хранятся только на этом устройстве. Приложение не собирает данные и не использует сеть.</string>
+    <string name="bg_none">Не выбрано</string>
+    <string name="bg_image">Фото</string>
+    <string name="bg_gif">GIF</string>
+    <string name="bg_video">Видео</string>
+
+    <!-- Theme / appearance -->
+    <string name="theme_mode_group">РЕЖИМ ОФОРМЛЕНИЯ</string>
+    <string name="theme_mode_system">Как на устройстве</string>
+    <string name="theme_mode_dark">Тёмная</string>
+    <string name="theme_mode_light">Светлая</string>
+    <string name="appearance_intro">Оформление применяется ко всему приложению: клавиатуре, дисплею, конвертеру, истории и настройкам.</string>
+    <string name="theme_desc_openui">Оригинальный дизайн Open UI: круги и фиолетовое свечение.</string>
+    <string name="theme_desc_expressive">Material 3 Expressive: плоские тональные клавиши и акцент как в калькуляторе Google.</string>
+    <string name="theme_desc_oneplus">Градиентные клавиши, коралловый акцент и пасхалка Never Settle (1 + =).</string>
+    <string name="theme_desc_nothing">Монохром, круглые клавиши, красный акцент и белая колонка операторов.</string>
+
+    <!-- Monet -->
+    <string name="monet_intro">Monet подстраивает цвета приложения под системные обои. Формы, шрифты и анимации выбранной темы сохраняются.</string>
+    <string name="monet_switch_title">Динамические цвета системы</string>
+    <string name="monet_switch_available">Палитра берётся из Android 12+</string>
+    <string name="monet_switch_unavailable">Недоступно на этой версии Android</string>
+    <string name="monet_unavailable_info">Monet появился в Android 12. На этой версии системы используются фирменные палитры тем.</string>
+    <string name="monet_palette_group">ПАЛИТРА СИСТЕМЫ</string>
+    <string name="monet_palette_labels">primary · secondary · tertiary · error</string>
+    <string name="monet_info">Monet можно включать для любой темы. Формы, шрифты и анимации выбранной темы остаются, а акцент и поверхности получают системный оттенок.</string>
+    <!-- Background -->
+    <string name="background_title">Фон</string>
+    <string name="background_intro">Поставьте на фон фотографию, GIF-анимацию или видео. Файлы выбираются через системный проводник и остаются на устройстве.</string>
+    <string name="background_not_selected">Фон не выбран</string>
+    <string name="background_source_group">ИСТОЧНИК</string>
+    <string name="background_image">Изображение</string>
+    <string name="background_image_subtitle">JPG, PNG, WebP</string>
+    <string name="background_gif">GIF-анимация</string>
+    <string name="background_gif_subtitle">Анимированный GIF</string>
+    <string name="background_video">Видео</string>
+    <string name="background_video_subtitle">MP4, WebM · без звука, зациклено</string>
+    <string name="background_remove">Убрать фон</string>
+    <string name="background_remove_subtitle">Вернуть фон выбранной темы</string>
+    <string name="background_info">Затемнение поверх фона подбирается темой автоматически, чтобы цифры и клавиши оставались читаемыми. Видео воспроизводится без звука и зациклено.</string>
+    <string name="background_no_permissions">Разрешения на доступ к файлам не требуются.</string>
+
+    <!-- About -->
+    <string name="about_title">О приложении</string>
+    <string name="about_logo">Логотип OpenUI Project</string>
+    <string name="about_version">Версия %1$s · OpenUI Project</string>
+    <string name="about_tagline">Лёгкий калькулятор в духе Open UI с темами Material 3 Expressive, OnePlus и Nothing.</string>
+    <string name="about_privacy">Работает полностью офлайн. Без GMS, рекламы, аналитики и сбора данных. История, настройки и фон хранятся только на устройстве.</string>
+    <string name="about_built_with">Kotlin + Jetpack Compose + Material 3. Открытый исходный код.</string>
+    <string name="about_repo">Репозиторий проекта</string>
+    <string name="about_browser_error">Не удалось открыть браузер</string>
+    <string name="about_footer">Сделано с вниманием к деталям · OpenUI Project</string>
+
+    <!-- Number systems -->
+    <string name="base_title">Системы счисления</string>
+    <string name="base_intro">Перевод целых чисел между десятичной, двоичной, восьмеричной и шестнадцатеричной системами.</string>
+    <string name="base_hex">Шестнадцатеричная</string>
+    <string name="base_dec">Десятичная</string>
+    <string name="base_oct">Восьмеричная</string>
+    <string name="base_bin">Двоичная</string>
+    <string name="base_bits">%1$d бит · %2$d бит со знаком</string>
+    <string name="base_copy">копировать</string>
+    <string name="toast_copied">Скопировано</string>
+
+    <!-- Unit converter -->
+    <string name="converter_title">Конвертация единиц</string>
+
+    <!-- Converter categories -->
+    <string name="cat_area">Площадь</string>
+    <string name="cat_length">Длина</string>
+    <string name="cat_temperature">Температура</string>
+    <string name="cat_volume">Объём</string>
+    <string name="cat_mass">Масса</string>
+    <string name="cat_time">Время</string>
+    <string name="cat_speed">Скорость</string>
+    <string name="cat_pressure">Давление</string>
+    <string name="cat_data">Данные</string>
+    <string name="cat_energy">Энергия</string>
+    <string name="cat_power">Мощность</string>
+    <string name="cat_angle">Угол</string>
+
+    <!-- Units -->
+    <string name="unit_m2">Квадратные метры</string>
+    <string name="unit_km2">Квадратные километры</string>
+    <string name="unit_cm2">Квадратные сантиметры</string>
+    <string name="unit_mm2">Квадратные миллиметры</string>
+    <string name="unit_ha">Гектары</string>
+    <string name="unit_acre">Акры</string>
+    <string name="unit_ft2">Квадратные футы</string>
+    <string name="unit_in2">Квадратные дюймы</string>
+    <string name="unit_yd2">Квадратные ярды</string>
+    <string name="unit_mi2">Квадратные мили</string>
+    <string name="unit_m">Метры</string>
+    <string name="unit_km">Километры</string>
+    <string name="unit_cm">Сантиметры</string>
+    <string name="unit_mm">Миллиметры</string>
+    <string name="unit_mi">Мили</string>
+    <string name="unit_yd">Ярды</string>
+    <string name="unit_ft">Футы</string>
+    <string name="unit_in">Дюймы</string>
+    <string name="unit_nmi">Морские мили</string>
+    <string name="unit_c">Градусы Цельсия</string>
+    <string name="unit_f">Градусы Фаренгейта</string>
+    <string name="unit_k">Кельвины</string>
+    <string name="unit_r">Градусы Ранкина</string>
+    <string name="unit_l">Литры</string>
+    <string name="unit_ml">Миллилитры</string>
+    <string name="unit_m3">Кубические метры</string>
+    <string name="unit_cm3">Кубические сантиметры</string>
+    <string name="unit_galus">Галлоны (США)</string>
+    <string name="unit_galuk">Галлоны (Великобритания)</string>
+    <string name="unit_qtus">Кварты (США)</string>
+    <string name="unit_ptus">Пинты (США)</string>
+    <string name="unit_flozus">Жидкие унции (США)</string>
+    <string name="unit_cupus">Чашки (США)</string>
+    <string name="unit_kg">Килограммы</string>
+    <string name="unit_g">Граммы</string>
+    <string name="unit_mg">Миллиграммы</string>
+    <string name="unit_t">Тонны</string>
+    <string name="unit_lb">Фунты</string>
+    <string name="unit_oz">Унции</string>
+    <string name="unit_st">Стоуны</string>
+    <string name="unit_ct">Караты</string>
+    <string name="unit_s">Секунды</string>
+    <string name="unit_ms">Миллисекунды</string>
+    <string name="unit_min">Минуты</string>
+    <string name="unit_h">Часы</string>
+    <string name="unit_day">Дни</string>
+    <string name="unit_week">Недели</string>
+    <string name="unit_month">Месяцы</string>
+    <string name="unit_year">Годы</string>
+    <string name="unit_mps">Метры в секунду</string>
+    <string name="unit_kmh">Километры в час</string>
+    <string name="unit_mph">Мили в час</string>
+    <string name="unit_knot">Узлы</string>
+    <string name="unit_fps">Футы в секунду</string>
+    <string name="unit_pa">Паскали</string>
+    <string name="unit_kpa">Килопаскали</string>
+    <string name="unit_bar">Бары</string>
+    <string name="unit_atm">Атмосферы</string>
+    <string name="unit_mmhg">Миллиметры ртутного столба</string>
+    <string name="unit_psi">Фунты на квадратный дюйм</string>
+    <string name="unit_bit">Биты</string>
+    <string name="unit_byte">Байты</string>
+    <string name="unit_kb">Килобайты</string>
+    <string name="unit_mb">Мегабайты</string>
+    <string name="unit_gb">Гигабайты</string>
+    <string name="unit_tb">Терабайты</string>
+    <string name="unit_kib">Кибибайты</string>
+    <string name="unit_mib">Мебибайты</string>
+    <string name="unit_gib">Гибибайты</string>
+    <string name="unit_tib">Тебибайты</string>
+    <string name="unit_j">Джоули</string>
+    <string name="unit_kj">Килоджоули</string>
+    <string name="unit_cal">Калории</string>
+    <string name="unit_kcal">Килокалории</string>
+    <string name="unit_wh">Ватт-часы</string>
+    <string name="unit_kwh">Киловатт-часы</string>
+    <string name="unit_ev">Электронвольты</string>
+    <string name="unit_btu">Британские тепловые единицы</string>
+    <string name="unit_w">Ватты</string>
+    <string name="unit_kw">Киловатты</string>
+    <string name="unit_mw">Мегаватты</string>
+    <string name="unit_hp">Лошадиные силы</string>
+    <string name="unit_ps">Метрические лошадиные силы</string>
+    <string name="unit_deg">Градусы</string>
+    <string name="unit_rad">Радианы</string>
+    <string name="unit_grad">Грады</string>
+    <string name="unit_turn">Обороты</string>
+</resources>

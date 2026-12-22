@@ -1,0 +1,10 @@
+First release of OpenUI Calculator.
+
+* Four themes: Open UI, Material 3 Expressive, OnePlus and Nothing
+* Dark, light and system appearance modes
+* Scientific mode, contextual percent and calculation history
+* Unit converter with 12 categories
+* Number systems: DEC, BIN, OCT, HEX
+* Photo, GIF and video backgrounds, Monet dynamic colors
+* English and Russian interface
+* No ads, trackers, Google services or network permission

@@ -1,0 +1,17 @@
+OpenUI Calculator is a fast, private calculator written in Kotlin with Jetpack Compose. It works fully offline: no ads, no analytics, no Google services, no network permission at all.
+
+Features:
+* Four complete design languages, switchable instantly: Open UI, Material 3 Expressive, OnePlus and Nothing.
+* Dark, light or follow-system appearance for every theme.
+* Optional Monet dynamic colors from the system wallpaper (Android 12+).
+* Scientific mode: sin, cos, tan (Deg/Rad), ln, log, square root, absolute value, 1/x, e^x, x², x^y, π, e, parentheses.
+* Live expression preview, big animated result, blinking caret and haptic feedback.
+* Contextual percent: 200 + 10% = 220, 200 × 10% = 20.
+* Programmer number systems: DEC, BIN, OCT, HEX with live conversion, bit length and copy-to-clipboard.
+* Unit converter with 12 categories: area, length, temperature, volume, mass, time, speed, pressure, data, energy, power, angle.
+* Calculation history grouped by day, tap to reuse, clear-all confirmation.
+* Personal background: photo, GIF animation or muted looping video picked through the system file picker.
+* Long-press the result to copy it to the clipboard.
+* English and Russian interface, hardware keyboard support.
+
+Nothing is collected or sent anywhere: history, settings and background stay on your device. The app requests no permissions.

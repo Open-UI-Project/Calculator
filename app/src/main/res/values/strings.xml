@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculator</string>
+
+    <!-- Common -->
+    <string name="action_back">Back</string>
+    <string name="action_delete_char">Delete character</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_delete_entry">Delete entry</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Calculator -->
+    <string name="calc_history">Calculation history</string>
+    <string name="calc_converter">Unit conversion</string>
+    <string name="calc_num_systems">Number systems</string>
+    <string name="calc_scientific">Scientific mode</string>
+    <string name="calc_more">More</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_about">About</string>
+    <string name="result">Result</string>
+    <string name="copied_value">Copied: %1$s</string>
+    <string name="error">Error</string>
+    <string name="error_division_by_zero">Division by zero</string>
+
+    <!-- History -->
+    <string name="history_title">History</string>
+    <string name="history_clear">Clear history</string>
+    <string name="history_clear_title">Clear history?</string>
+    <string name="history_clear_message">All calculations will be deleted from this device. They cannot be restored.</string>
+    <string name="history_today">Today</string>
+    <string name="history_yesterday">Yesterday</string>
+    <string name="history_empty">History is empty</string>
+    <string name="history_empty_hint">Your calculations will appear here</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_customization">CUSTOMIZATION</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_monet_on">Dynamic colors enabled</string>
+    <string name="settings_monet_off">Colors from system wallpaper</string>
+    <string name="settings_background">App background</string>
+    <string name="settings_info">Settings are stored on this device only. The app does not collect data or use the network.</string>
+    <string name="bg_none">Not selected</string>
+    <string name="bg_image">Photo</string>
+    <string name="bg_gif">GIF</string>
+    <string name="bg_video">Video</string>
+
+    <!-- Theme / appearance -->
+    <string name="theme_mode_group">APPEARANCE MODE</string>
+    <string name="theme_mode_system">Device</string>
+    <string name="theme_mode_dark">Dark</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="appearance_intro">The look applies to the whole app: keypad, display, converter, history and settings.</string>
+    <string name="theme_desc_openui">The original Open UI design: round keys and a violet press glow.</string>
+    <string name="theme_desc_expressive">Material 3 Expressive: flat tonal keys and an accent like Google Calculator.</string>
+    <string name="theme_desc_oneplus">Gradient keys, coral accent and the Never Settle easter egg (1 + =).</string>
+    <string name="theme_desc_nothing">Monochrome, round keys, red accent and a white operator column.</string>
+
+    <!-- Monet -->
+    <string name="monet_intro">Monet adapts the app colors to the system wallpaper. Shapes, fonts and animations of the selected theme are kept.</string>
+    <string name="monet_switch_title">System dynamic colors</string>
+    <string name="monet_switch_available">Palette is taken from Android 12+</string>
+    <string name="monet_switch_unavailable">Not available on this Android version</string>
+    <string name="monet_unavailable_info">Monet arrived in Android 12. This Android version uses the built-in palettes of the themes.</string>
+    <string name="monet_palette_group">SYSTEM PALETTE</string>
+    <string name="monet_palette_labels">primary · secondary · tertiary · error</string>
+    <string name="monet_info">Monet can be enabled for any theme. Shapes, fonts and animations of the selected theme are kept, while the accent and surfaces take the system color.</string>
+    <!-- Background -->
+    <string name="background_title">Background</string>
+    <string name="background_intro">Set a photo, a GIF animation or a video as the background. Files are picked through the system file picker and stay on the device.</string>
+    <string name="background_not_selected">No background selected</string>
+    <string name="background_source_group">SOURCE</string>
+    <string name="background_image">Image</string>
+    <string name="background_image_subtitle">JPG, PNG, WebP</string>
+    <string name="background_gif">GIF animation</string>
+    <string name="background_gif_subtitle">Animated GIF</string>
+    <string name="background_video">Video</string>
+    <string name="background_video_subtitle">MP4, WebM · muted, looping</string>
+    <string name="background_remove">Remove background</string>
+    <string name="background_remove_subtitle">Return to the theme background</string>
+    <string name="background_info">The scrim over the wallpaper is picked by the theme automatically so digits and keys stay readable. Video plays muted and loops.</string>
+    <string name="background_no_permissions">No file permissions are required.</string>
+
+    <!-- About -->
+    <string name="about_title">About</string>
+    <string name="about_logo">OpenUI Project logo</string>
+    <string name="about_version">Version %1$s · OpenUI Project</string>
+    <string name="about_tagline">A lightweight calculator in the spirit of Open UI with Material 3 Expressive, OnePlus and Nothing themes.</string>
+    <string name="about_privacy">Works fully offline. No GMS, ads, analytics or data collection. History, settings and background are stored on the device only.</string>
+    <string name="about_built_with">Kotlin + Jetpack Compose + Material 3. Open source.</string>
+    <string name="about_repo">Project repository</string>
+    <string name="about_browser_error">Could not open the browser</string>
+    <string name="about_footer">Made with attention to detail · OpenUI Project</string>
+
+    <!-- Number systems -->
+    <string name="base_title">Number systems</string>
+    <string name="base_intro">Convert whole numbers between decimal, binary, octal and hexadecimal.</string>
+    <string name="base_hex">Hexadecimal</string>
+    <string name="base_dec">Decimal</string>
+    <string name="base_oct">Octal</string>
+    <string name="base_bin">Binary</string>
+    <string name="base_bits">%1$d bit · %2$d bits signed</string>
+    <string name="base_copy">copy</string>
+    <string name="toast_copied">Copied</string>
+
+    <!-- Unit converter -->
+    <string name="converter_title">Unit conversion</string>
+
+    <!-- Converter categories -->
+    <string name="cat_area">Area</string>
+    <string name="cat_length">Length</string>
+    <string name="cat_temperature">Temperature</string>
+    <string name="cat_volume">Volume</string>
+    <string name="cat_mass">Mass</string>
+    <string name="cat_time">Time</string>
+    <string name="cat_speed">Speed</string>
+    <string name="cat_pressure">Pressure</string>
+    <string name="cat_data">Data</string>
+    <string name="cat_energy">Energy</string>
+    <string name="cat_power">Power</string>
+    <string name="cat_angle">Angle</string>
+
+    <!-- Units -->
+    <string name="unit_m2">Square meters</string>
+    <string name="unit_km2">Square kilometers</string>
+    <string name="unit_cm2">Square centimeters</string>
+    <string name="unit_mm2">Square millimeters</string>
+    <string name="unit_ha">Hectares</string>
+    <string name="unit_acre">Acres</string>
+    <string name="unit_ft2">Square feet</string>
+    <string name="unit_in2">Square inches</string>
+    <string name="unit_yd2">Square yards</string>
+    <string name="unit_mi2">Square miles</string>
+    <string name="unit_m">Meters</string>
+    <string name="unit_km">Kilometers</string>
+    <string name="unit_cm">Centimeters</string>
+    <string name="unit_mm">Millimeters</string>
+    <string name="unit_mi">Miles</string>
+    <string name="unit_yd">Yards</string>
+    <string name="unit_ft">Feet</string>
+    <string name="unit_in">Inches</string>
+    <string name="unit_nmi">Nautical miles</string>
+    <string name="unit_c">Degrees Celsius</string>
+    <string name="unit_f">Degrees Fahrenheit</string>
+    <string name="unit_k">Kelvin</string>
+    <string name="unit_r">Degrees Rankine</string>
+    <string name="unit_l">Liters</string>
+    <string name="unit_ml">Milliliters</string>
+    <string name="unit_m3">Cubic meters</string>
+    <string name="unit_cm3">Cubic centimeters</string>
+    <string name="unit_galus">Gallons (US)</string>
+    <string name="unit_galuk">Gallons (UK)</string>
+    <string name="unit_qtus">Quarts (US)</string>
+    <string name="unit_ptus">Pints (US)</string>
+    <string name="unit_flozus">Fluid ounces (US)</string>
+    <string name="unit_cupus">Cups (US)</string>
+    <string name="unit_kg">Kilograms</string>
+    <string name="unit_g">Grams</string>
+    <string name="unit_mg">Milligrams</string>
+    <string name="unit_t">Tonnes</string>
+    <string name="unit_lb">Pounds</string>
+    <string name="unit_oz">Ounces</string>
+    <string name="unit_st">Stones</string>
+    <string name="unit_ct">Carats</string>
+    <string name="unit_s">Seconds</string>
+    <string name="unit_ms">Milliseconds</string>
+    <string name="unit_min">Minutes</string>
+    <string name="unit_h">Hours</string>
+    <string name="unit_day">Days</string>
+    <string name="unit_week">Weeks</string>
+    <string name="unit_month">Months</string>
+    <string name="unit_year">Years</string>
+    <string name="unit_mps">Meters per second</string>
+    <string name="unit_kmh">Kilometers per hour</string>
+    <string name="unit_mph">Miles per hour</string>
+    <string name="unit_knot">Knots</string>
+    <string name="unit_fps">Feet per second</string>
+    <string name="unit_pa">Pascals</string>
+    <string name="unit_kpa">Kilopascals</string>
+    <string name="unit_bar">Bars</string>
+    <string name="unit_atm">Atmospheres</string>
+    <string name="unit_mmhg">Millimeters of mercury</string>
+    <string name="unit_psi">Pounds per square inch</string>
+    <string name="unit_bit">Bits</string>
+    <string name="unit_byte">Bytes</string>
+    <string name="unit_kb">Kilobytes</string>
+    <string name="unit_mb">Megabytes</string>
+    <string name="unit_gb">Gigabytes</string>
+    <string name="unit_tb">Terabytes</string>
+    <string name="unit_kib">Kibibytes</string>
+    <string name="unit_mib">Mebibytes</string>
+    <string name="unit_gib">Gibibytes</string>
+    <string name="unit_tib">Tebibytes</string>
+    <string name="unit_j">Joules</string>
+    <string name="unit_kj">Kilojoules</string>
+    <string name="unit_cal">Calories</string>
+    <string name="unit_kcal">Kilocalories</string>
+    <string name="unit_wh">Watt-hours</string>
+    <string name="unit_kwh">Kilowatt-hours</string>
+    <string name="unit_ev">Electronvolts</string>
+    <string name="unit_btu">British thermal units</string>
+    <string name="unit_w">Watts</string>
+    <string name="unit_kw">Kilowatts</string>
+    <string name="unit_mw">Megawatts</string>
+    <string name="unit_hp">Horsepower</string>
+    <string name="unit_ps">Metric horsepower</string>
+    <string name="unit_deg">Degrees</string>
+    <string name="unit_rad">Radians</string>
+    <string name="unit_grad">Gradians</string>
+    <string name="unit_turn">Turns</string>
+</resources>
+
